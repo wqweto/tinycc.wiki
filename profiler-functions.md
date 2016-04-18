@@ -1,5 +1,6 @@
 Profiling results as of commit [cdc16d4](https://github.com/TinyCC/tinycc/commit/cdc16d428f32294aa06b293fb81123f418e38b82)
 
+### Functions
 | Function Name                           | Inclusive Samples | Exclusive Samples | Inclusive Samples % | Exclusive Samples % |
 |-----------------------------------------|------------------:|------------------:|--------------------:|--------------------:|
 | __open                                  |             5'494 |             5'494 |               36.98 |               36.98 |
@@ -203,4 +204,17 @@ Profiling results as of commit [cdc16d4](https://github.com/TinyCC/tinycc/commit
 | tcc_parse_args                          |               187 |                 0 |                1.26 |                0.00 |
 | tcc_set_environment                     |                 2 |                 0 |                0.01 |                0.00 |
 
-Here the same [table as call-tree (filter < 0.1%)](https://dl.unicontsoft.com/upload/profiler-call-tree.html)
+### Call-tree
+
+Here the same [table as call-tree (filter < 0.1%)](https://dl.unicontsoft.com/upload/profiler-call-tree.html) -- ext. link to preserve HTML formatting.
+
+### Modules
+| Name             | Inclusive Samples | Exclusive Samples | Inclusive Samples % | Exclusive Samples % |
+|------------------|------------------:|------------------:|--------------------:|--------------------:|
+| ucrtbase.dll     |             7'707 |             7'707 |               51.88 |               51.88 |
+| libtcc.dll       |            14'854 |             6'840 |               99.99 |               46.04 |
+| vcruntime140.dll |               293 |               293 |                1.97 |                1.97 |
+| ntdll.dll        |                 8 |                 8 |                0.05 |                0.05 |
+| KernelBase.dll   |                 5 |                 5 |                0.03 |                0.03 |
+| tcc.exe          |            14'856 |                 2 |              100.00 |                0.01 |
+| kernel32.dll     |                 1 |                 1 |                0.01 |                0.01 |
