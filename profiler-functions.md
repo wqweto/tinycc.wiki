@@ -1,4 +1,4 @@
-Profiling results as of commit cdc16d428f32294aa06b293fb81123f418e38b82
+Profiling results as of commit [cdc16d4](https://github.com/TinyCC/tinycc/commit/cdc16d428f32294aa06b293fb81123f418e38b82)
 
 | Function Name                           | Inclusive Samples | Exclusive Samples | Inclusive Samples % | Exclusive Samples % |
 |-----------------------------------------|------------------:|------------------:|--------------------:|--------------------:|
@@ -202,3 +202,5 @@ Profiling results as of commit cdc16d428f32294aa06b293fb81123f418e38b82
 | tcc_new                                 |                20 |                 0 |                0.13 |                0.00 |
 | tcc_parse_args                          |               187 |                 0 |                1.26 |                0.00 |
 | tcc_set_environment                     |                 2 |                 0 |                0.01 |                0.00 |
+
+Here the same [table as call-tree (filter < 0.1%)](https://dl.unicontsoft.com/upload/profiler-call-tree.html)
