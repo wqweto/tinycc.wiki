@@ -1,3 +1,5 @@
+Profiling results as of commit cdc16d428f32294aa06b293fb81123f418e38b82
+
 | Function Name                           | Inclusive Samples | Exclusive Samples | Inclusive Samples % | Exclusive Samples % |
 |-----------------------------------------|------------------:|------------------:|--------------------:|--------------------:|
 | __open                                  |             5'494 |             5'494 |               36.98 |               36.98 |
